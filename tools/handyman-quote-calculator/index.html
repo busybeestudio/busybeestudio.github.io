@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Handyman Quote Calculator: Price a Job and Print the Quote</title>
+<meta name="description" content="Free handyman quote calculator: enter hours, rate, materials, markup, trip charge and tax for a job total, then print a clean quote. No sign-up.">
+<link rel="canonical" href="https://busybeestudio.github.io/tools/handyman-quote-calculator/">
+<style>
+:root{--navy:#13213f;--gold:#f5c84c;--cream:#fff4d6;--ink:#13213f;--muted:#4a5878;--line:#d9c98f;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink)}
+header.top{background:var(--navy);color:var(--cream);padding:14px 16px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header.top .wrap{padding:0}
+h1{margin:0;font-size:1.35rem;line-height:1.2}
+h1 span{color:var(--gold)}
+.intro{padding:16px 0 4px;color:var(--muted)}
+.privacy{background:var(--white);border-left:5px solid var(--gold);padding:8px 12px;margin:8px 0 16px;border-radius:4px;font-size:.92rem}
+main.grid{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){main.grid{grid-template-columns:minmax(0,1fr)}}
+main.grid>*{min-width:0}
+section.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 10px;font-size:1.05rem}
+label{display:block;font-weight:600;font-size:.9rem;margin:10px 0 4px}
+input,select{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8a93ab;border-radius:6px;padding:8px;min-height:40px}
+input:focus,select:focus,button:focus-visible{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--navy)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hint{font-size:.85rem;color:var(--muted);margin:4px 0 0}
+.btn{background:var(--navy);color:var(--cream);border:2px solid var(--navy);border-radius:8px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}
+.btn.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.total{font-size:2rem;font-weight:800;margin:4px 0}
+table.q{width:100%;border-collapse:collapse;font-size:.95rem}
+table.q td{padding:6px 4px;border-bottom:1px dashed var(--line)}
+table.q td.n{text-align:right;white-space:nowrap}
+table.q tr.sum td{font-weight:800;border-bottom:0;border-top:2px solid var(--navy)}
+.note{font-size:.85rem;color:var(--muted)}
+.next{background:var(--navy);color:var(--cream);border-radius:10px;padding:14px 16px;margin-top:12px}
+.next a{color:var(--gold);font-weight:700}
+.howto{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 24px}
+.howto h2{font-size:1.1rem}
+footer{color:var(--muted);font-size:.85rem;padding:12px 0 28px}
+#printQuote{display:none}
+@media print{
+ body{background:#fff}
+ header.top,.intro,.privacy,main.grid,.howto,footer{display:none!important}
+ #printQuote{display:block;padding:10mm;font-size:12pt}
+ #printQuote h2{font-size:18pt;margin:0 0 4mm}
+ #printQuote table.q td{border-bottom:1px solid #bbb}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><h1>Free <span>Handyman Quote Calculator</span></h1></div></header>
+<div class="wrap">
+<p class="intro">Price a handyman job in a minute: labor, materials with your markup, a trip charge, your minimum and tax. Then print a clean quote for your customer.</p>
+<p class="privacy">Private: everything stays in your browser. Nothing is sent or saved, and there is no sign-up.</p>
+<main class="grid">
+<div>
+<section class="card">
+<h2>The job</h2>
+<label for="job">Job</label>
+<input id="job" value="Install ceiling fan" maxlength="80">
+<div class="row2">
+<div><label for="hours">Hours of labor</label><input id="hours" type="number" min="0" step="0.25" value="2" inputmode="decimal"></div>
+<div><label for="rate">Hourly rate ($)</label><input id="rate" type="number" min="0" step="1" value="75" inputmode="decimal"></div>
+</div>
+<div class="row2">
+<div><label for="mat">Materials cost ($)</label><input id="mat" type="number" min="0" step="0.01" value="40" inputmode="decimal"></div>
+<div><label for="markup">Materials markup (%)</label><input id="markup" type="number" min="0" step="1" value="20" inputmode="decimal"></div>
+</div>
+<div class="row2">
+<div><label for="trip">Trip charge ($)</label><input id="trip" type="number" min="0" step="1" value="0" inputmode="decimal"></div>
+<div><label for="min">Minimum job charge ($)</label><input id="min" type="number" min="0" step="1" value="0" inputmode="decimal"></div>
+</div>
+<div class="row2">
+<div><label for="tax">Sales tax (%)</label><input id="tax" type="number" min="0" step="0.01" value="0" inputmode="decimal"></div>
+<div><label for="taxon">Tax applies to</label><select id="taxon"><option value="materials">Materials only</option><option value="all">The whole quote</option></select></div>
+</div>
+<p class="hint">Whether labor is taxed depends on your state and the kind of job. Check your state's rules; leave tax at 0 if you're not sure.</p>
+</section>
+<section class="card">
+<h2>For the printed quote (optional)</h2>
+<label for="biz">Your business name</label><input id="biz" maxlength="60" placeholder="Your business">
+<label for="cust">Customer</label><input id="cust" maxlength="60" placeholder="Customer name">
+<label for="valid">Quote valid for (days)</label><input id="valid" type="number" min="1" step="1" value="30">
+</section>
+</div>
+<div>
+<section class="card" aria-live="polite">
+<h2>Your quote</h2>
+<div class="total" id="total">$0.00</div>
+<table class="q" id="lines"></table>
+<p class="note" id="minnote"></p>
+<div class="btns"><button class="btn gold" id="print" type="button">Print the quote</button></div>
+<div class="next">Want every common job pre-priced? <a id="nextlink" href="https://busybeestudioshop.com/products/handyman-pricing-sheet?utm_source=handyman-quote-calculator&amp;utm_medium=crosssell&amp;utm_campaign=handyman-pricing-sheet">The Handyman Job Pricing Sheet</a></div>
+</section>
+</div>
+</main>
+<section class="howto">
+<h2>How the handyman quote is worked out</h2>
+<ol>
+<li><strong>Labor:</strong> hours times your hourly rate.</li>
+<li><strong>Materials:</strong> what you pay for parts, plus your markup (20% markup on $40 of parts is $48).</li>
+<li><strong>Trip charge:</strong> added once, for the drive and setup.</li>
+<li><strong>Minimum:</strong> if labor, materials and trip come to less than your minimum job charge, the quote is raised to the minimum.</li>
+<li><strong>Tax:</strong> added last, on materials only or on the whole quote, as you choose.</li>
+</ol>
+<p>Every amount is rounded to the cent. The quote is an estimate for your customer, not an invoice.</p>
+</section>
+<footer>Made by Busy Bee Studio. A free tool: no account, no tracking, works offline once loaded.</footer>
+</div>
+<div id="printQuote"></div>
+<script>
+(function(){
+function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0}
+function r2(x){return Math.round((x+Number.EPSILON)*100)/100}
+function money(x){return "$"+r2(x).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function quote(i){
+ var labor=r2(i.hours*i.rate);
+ var materials=r2(i.mat*(1+i.markup/100));
+ var trip=r2(i.trip);
+ var sub=r2(labor+materials+trip);
+ var minAdj=i.min>sub?r2(i.min-sub):0;
+ var pre=r2(sub+minAdj);
+ var base=i.taxon==="all"?pre:materials;
+ var tax=r2(base*i.tax/100);
+ return {labor:labor,materials:materials,trip:trip,sub:sub,minAdj:minAdj,pre:pre,tax:tax,total:r2(pre+tax)};
+}
+window.handymanQuote=quote;
+function read(){return {hours:num("hours"),rate:num("rate"),mat:num("mat"),markup:num("markup"),trip:num("trip"),min:num("min"),tax:num("tax"),taxon:document.getElementById("taxon").value}}
+function rows(q,i){
+ var r=[["Labor ("+i.hours+" h at "+money(i.rate)+"/h)",q.labor],["Materials",q.materials]];
+ if(q.trip>0)r.push(["Trip charge",q.trip]);
+ if(q.minAdj>0)r.push(["Minimum job charge adjustment",q.minAdj]);
+ if(q.tax>0)r.push(["Sales tax ("+i.tax+"%"+(i.taxon==="all"?"":", materials")+")",q.tax]);
+ return r;
+}
+function table(r,total){return r.map(function(x){return "<tr><td>"+esc(x[0])+"</td><td class=n>"+money(x[1])+"</td></tr>"}).join("")+"<tr class=sum><td>Total</td><td class=n>"+money(total)+"</td></tr>"}
+function render(){
+ var i=read(),q=quote(i),r=rows(q,i);
+ document.getElementById("total").textContent=money(q.total);
+ document.getElementById("lines").innerHTML=table(r,q.total);
+ document.getElementById("minnote").textContent=q.minAdj>0?"Raised to your minimum job charge of "+money(i.min)+" before tax.":"";
+ var biz=document.getElementById("biz").value.trim(),cust=document.getElementById("cust").value.trim(),job=document.getElementById("job").value.trim();
+ var days=Math.max(1,Math.round(parseFloat(document.getElementById("valid").value)||30));
+ var d=new Date();
+ document.getElementById("printQuote").innerHTML="<h2>"+esc(biz||"Quote")+"</h2><p>Date: "+d.toLocaleDateString("en-US")+(cust?"<br>For: "+esc(cust):"")+(job?"<br>Job: "+esc(job):"")+"</p><table class=q>"+table(r,q.total)+"</table><p>This quote is valid for "+days+" days. Final price may change if the work needed differs from what is described.</p>";
+}
+document.querySelectorAll("input,select").forEach(function(el){el.addEventListener("input",render);el.addEventListener("change",render)});
+document.getElementById("print").addEventListener("click",function(){render();window.print()});
+render();
+})();
+</script>
+</body>
+</html>
