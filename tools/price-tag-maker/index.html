@@ -70,10 +70,13 @@ footer a{color:var(--gold)}
 .proline{margin:10px 0 0;font-size:.92rem;color:var(--muted)}
 .proline[hidden]{display:none}
 .proline a{color:var(--navy);font-weight:700}
+.reprice{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:16px}
+.reprice ol{margin:0 0 8px;padding-left:20px}
+.reprice a{color:var(--navy);font-weight:700}
 @media print{
  @page{margin:0}
  body{background:#fff}
- header.top,.intro,.privacy,.editor,.pro,.proline,footer,.sheetbox-title,.noprint{display:none!important}
+ header.top,.intro,.privacy,.editor,.pro,.proline,.reprice,footer,.sheetbox-title,.noprint{display:none!important}
  main.grid{display:block}.wrap{padding:0;max-width:none}
  .sheetbox{border:0;padding:0;background:none;overflow:visible}
  #sheet{box-shadow:none;margin:0;width:auto!important;min-height:0;padding:8mm;transform:none!important}
@@ -143,6 +146,12 @@ footer a{color:var(--gold)}
 <p style="margin:0">Selling at a market? Get Pro and our Craft Fair Profit Calculator together in the <a href="https://busybeestudios.gumroad.com/l/craft-fair-seller-bundle?utm_source=price-tag-maker&utm_medium=crosssell&utm_campaign=craft-fair-seller-bundle" rel="noopener">Craft Fair Seller Bundle</a>, $14.99 ($6.01 less than buying both).</p>
 <p style="margin:0"><a href="https://busybeestudio.github.io/tools/craft-fair-tracker/" rel="noopener" data-i="cft_link"></a></p>
 </section>
+<section class="reprice" aria-labelledby="rpt">
+<h2 id="rpt" data-i="rp_h"></h2>
+<p data-i="rp_intro"></p>
+<ol><li data-i="rp1"></li><li data-i="rp2"></li><li data-i="rp3"></li></ol>
+<p style="margin:0"><span data-i="rp_pro"></span> <a href="https://busybeestudios.gumroad.com/l/price-tag-maker-pro?utm_source=website&amp;utm_medium=crosslink&amp;utm_campaign=price-tag-maker-pro" target="_blank" rel="noopener" data-i="rp_link"></a></p>
+</section>
 <p class="proline">Selling at a market? Get the printable booth signs (price list, scan to pay, tent cards), $6: <a href="https://busybeestudios.gumroad.com/l/craft-fair-booth-signs?utm_source=website&amp;utm_medium=tool&amp;utm_campaign=market-booth-sign-set" target="_blank" rel="noopener">Market Booth Sign Set</a></p>
 </div>
 
@@ -206,7 +215,8 @@ print:"Print tags",sample:"Load example",printhint:"tags ready. In the print win
 preview:"Preview",name_ph:"Product name",price_ph:"0.00",note_ph:"Note (optional)",remove:"Remove product",
 pro_h:"Pro upgrade: $9 one-time, via Gumroad",pro1:"Upload your logo onto every tag",pro2:"8 designs: 4 new ones including kraft label and bold border",pro3:"Save and load named price lists as .json files",pro4:"Sale tags with the old price struck through and a percent-off badge",
 pro_note:"Price Tag Maker Pro is now available as a one-time $9 download. This free version keeps working as it is.",pro_link:"See Price Tag Maker Pro on Gumroad",cft_link:"Selling at a craft fair? Track your stock and sales with our free Craft Fair Tracker",
-empty:"Add a product to see your tags here.",home:"More from Busy Bee Studio",contact:"Contact",copies_of:"copies of",proline:"Want more? Pro ($9, one-time) adds your logo on every tag, sale tags with % off, SKU lines and saved price lists.",prolink:"See Price Tag Maker Pro"},
+empty:"Add a product to see your tags here.",home:"More from Busy Bee Studio",contact:"Contact",copies_of:"copies of",proline:"Want more? Pro ($9, one-time) adds your logo on every tag, sale tags with % off, SKU lines and saved price lists.",prolink:"See Price Tag Maker Pro",
+rp_h:"New prices for 2027? Re-print your tags in minutes",rp_intro:"January is when many makers update their prices. Your tags can catch up in three steps:",rp1:"Under Paste a list, paste your products with the new prices, one per line, and click Add pasted lines.",rp2:"Keep the same tag size and style, so the new tags match your display.",rp3:"Print, cut and swap out the old tags before your first market of the year.",rp_pro:"Price Tag Maker Pro also saves your price lists, so next time you only change the numbers, and makes sale tags that show the old and new price.",rp_link:"See Price Tag Maker Pro"},
 es:{title:"Creador de etiquetas de precio",intro:"Escribe tus productos y precios, elige un tamaño e imprime etiquetas listas para recortar para tu feria de artesanía, mercadillo o puesto. Funciona con papel Carta y A4.",
 privacy:"Todo se queda en tu navegador; no se envía nada a ningún sitio.",privacy_short:"Todo se queda en tu navegador; no se envía nada a ningún sitio.",
 h_setup:"1. Estilo de etiqueta",shop:"Nombre de tu tienda (opcional)",cur:"Símbolo de moneda",curpos:"Posición del símbolo",before:"Antes del precio ($5)",after:"Después del precio (5 €)",
@@ -218,7 +228,8 @@ print:"Imprimir etiquetas",sample:"Cargar ejemplo",printhint:"etiquetas listas. 
 preview:"Vista previa",name_ph:"Nombre del producto",price_ph:"0.00",note_ph:"Nota (opcional)",remove:"Quitar producto",
 pro_h:"Mejora Pro: $9, pago único, en Gumroad",pro1:"Sube tu logotipo a todas las etiquetas",pro2:"8 diseños: 4 nuevos, incluidas etiqueta kraft y borde grueso",pro3:"Guarda y carga listas de precios con nombre como archivos .json",pro4:"Etiquetas de oferta con el precio anterior tachado y una insignia de descuento",
 pro_note:"Price Tag Maker Pro ya está disponible como descarga única de $9. Esta versión gratuita sigue funcionando igual.",pro_link:"Ver Price Tag Maker Pro en Gumroad",cft_link:"¿Vendes en una feria? Controla tu inventario y tus ventas con nuestro Control de ferias gratis",
-empty:"Añade un producto para ver tus etiquetas aquí.",home:"Más de Busy Bee Studio",contact:"Contacto",copies_of:"copias de",proline:"¿Quieres más? Pro ($9, pago único) añade tu logotipo en cada etiqueta, etiquetas de oferta con % de descuento, líneas de SKU y listas de precios guardadas.",prolink:"Ver Price Tag Maker Pro"}
+empty:"Añade un producto para ver tus etiquetas aquí.",home:"Más de Busy Bee Studio",contact:"Contacto",copies_of:"copias de",proline:"¿Quieres más? Pro ($9, pago único) añade tu logotipo en cada etiqueta, etiquetas de oferta con % de descuento, líneas de SKU y listas de precios guardadas.",prolink:"Ver Price Tag Maker Pro",
+rp_h:"¿Precios nuevos para 2027? Vuelve a imprimir tus etiquetas en minutos",rp_intro:"Enero es cuando muchos artesanos actualizan sus precios. Tus etiquetas se ponen al día en tres pasos:",rp1:"En «Pegar una lista», pega tus productos con los precios nuevos, uno por línea, y pulsa «Añadir líneas pegadas».",rp2:"Mantén el mismo tamaño y estilo de etiqueta, para que las nuevas combinen con tu puesto.",rp3:"Imprime, recorta y cambia las etiquetas viejas antes de tu primer mercadillo del año.",rp_pro:"Price Tag Maker Pro además guarda tus listas de precios, así la próxima vez solo cambias los números, y crea etiquetas de oferta con el precio anterior y el nuevo.",rp_link:"Ver Price Tag Maker Pro"}
 };
 var lang="en",items=[],MAX=300;
 var $=function(id){return document.getElementById(id)};
