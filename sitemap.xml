@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://busybeestudio.github.io/</loc></url>
-  <url><loc>https://busybeestudio.github.io/tools/price-tag-maker/</loc></url>
-  <url><loc>https://busybeestudio.github.io/tools/craft-fair-tracker/</loc></url>
-  <url><loc>https://busybeestudio.github.io/guides/how-to-price-items-for-a-craft-fair/</loc><lastmod>2026-11-12</lastmod></url>
-<url><loc>https://busybeestudio.github.io/guides/how-to-track-sales-at-a-craft-fair/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/tools/price-tag-maker/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/tools/craft-fair-tracker/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/tools/handyman-quote-calculator/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/guides/how-to-price-items-for-a-craft-fair/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://busybeestudio.github.io/guides/how-to-track-sales-at-a-craft-fair/</loc><lastmod>2026-11-17</lastmod></url>
 </urlset>
