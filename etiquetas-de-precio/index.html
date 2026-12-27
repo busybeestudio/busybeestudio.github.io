@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etiquetas de precio para imprimir gratis | Busy Bee Studio</title>
+<meta name="description" content="Crea e imprime gratis etiquetas de precio para tu venta de garaje, tianguis, bazar o feria de artesanía. Sin registro. Papel carta o A4.">
+<link rel="canonical" href="https://busybeestudio.github.io/etiquetas-de-precio/">
+<link rel="alternate" hreflang="es" href="https://busybeestudio.github.io/etiquetas-de-precio/">
+<link rel="alternate" hreflang="en" href="https://busybeestudio.github.io/tools/price-tag-maker/">
+<link rel="alternate" hreflang="x-default" href="https://busybeestudio.github.io/tools/price-tag-maker/">
+<meta property="og:title" content="Etiquetas de precio para imprimir gratis">
+<meta property="og:description" content="Escribe tus productos y precios e imprime etiquetas listas para recortar. Gratis, sin registro, en papel carta o A4.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_419">
+<meta property="og:url" content="https://busybeestudio.github.io/etiquetas-de-precio/">
+<style>
+:root{--navy:#13213f;--gold:#f5c84c;--cream:#fff4d6;--ink:#13213f;--muted:#4a5878;--line:#d9c98f;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink)}
+header.top{background:var(--navy);color:var(--cream);padding:14px 16px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 16px}
+header.top .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:0}
+h1{margin:0;font-size:1.35rem;line-height:1.2}
+h1 span{color:var(--gold)}
+.langlink{display:inline-flex;align-items:center;min-height:40px;border:2px solid var(--gold);border-radius:8px;padding:6px 14px;color:var(--cream);font-weight:600;text-decoration:none}
+.langlink:hover{background:var(--gold);color:var(--navy)}
+.langlink:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.intro{padding:16px 0 4px;color:var(--muted)}
+.privacy{background:var(--white);border-left:5px solid var(--gold);padding:8px 12px;margin:8px 0 16px;border-radius:4px;font-size:.92rem}
+main.grid{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:860px){main.grid{grid-template-columns:minmax(0,1fr)}}
+main.grid>*{min-width:0}
+section.card{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+h2{margin:0 0 10px;font-size:1.05rem}
+label{display:block;font-weight:600;font-size:.9rem;margin:10px 0 4px}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid #8a93ab;border-radius:6px;padding:8px;min-height:40px}
+input:focus,select:focus,textarea:focus,button:focus-visible{outline:3px solid var(--gold);outline-offset:1px;border-color:var(--navy)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
+.btn{background:var(--navy);color:var(--cream);border:2px solid var(--navy);border-radius:8px;padding:9px 14px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}
+.btn.gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+.btn:hover{filter:brightness(1.08)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) 84px 64px 42px;gap:6px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px dashed var(--line);align-items:center}
+.item .nm1{grid-column:1/-1}
+.item button.x{min-height:40px;border:1.5px solid #8a93ab;background:#fff;border-radius:6px;cursor:pointer;font-size:1.1rem;color:#8a1c1c}
+.hint{font-size:.85rem;color:var(--muted);margin:4px 0 0}
+.pro{background:var(--navy);color:var(--cream);border-radius:10px;padding:16px}
+.pro h2{color:var(--gold)}
+.pro ul{margin:0 0 8px;padding-left:20px}
+.pro a{color:var(--gold);font-weight:700}
+.count{font-weight:700}
+.sheetbox{overflow:auto;background:#e8dcb0;border:1px solid var(--line);border-radius:10px;padding:12px}
+#sheet{background:#fff;margin:0 auto;box-shadow:0 2px 8px rgba(0,0,0,.2);display:flex;flex-wrap:wrap;align-content:flex-start;padding:8mm;width:215.9mm;min-height:150mm;transform-origin:top left}
+#sheet.a4{width:210mm}
+.tag{border:.3mm dashed #777;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:2mm;color:var(--tc);background:var(--tb);break-inside:avoid;page-break-inside:avoid}
+.tag.s-sm{width:50mm;height:30mm}.tag.s-md{width:70mm;height:40mm}.tag.s-lg{width:90mm;height:55mm}
+.tag .shop{font-size:2.8mm;letter-spacing:.3mm;text-transform:uppercase;opacity:.85}
+.tag .nm{font-weight:700;line-height:1.15;margin:.8mm 0}
+.tag .pr{font-weight:800;line-height:1}
+.tag .nt{opacity:.85;line-height:1.15}
+.s-sm .nm{font-size:4.2mm}.s-sm .pr{font-size:8mm}.s-sm .nt{font-size:2.8mm}
+.s-md .nm{font-size:5.2mm}.s-md .pr{font-size:11mm}.s-md .nt{font-size:3.4mm}
+.s-lg .nm{font-size:6.6mm}.s-lg .pr{font-size:15mm}.s-lg .nt{font-size:4.2mm}
+.d-plain{--tc:#13213f;--tb:#fff}
+.d-gold{--tc:#13213f;--tb:#f5c84c}
+.d-navy{--tc:#fff4d6;--tb:#13213f}
+.d-border{--tc:#13213f;--tb:#fff;outline:1mm solid #13213f;outline-offset:-2.2mm}
+.hole::before{content:"";position:absolute;top:2mm;left:50%;width:3mm;height:3mm;margin-left:-1.5mm;border:.3mm solid #777;border-radius:50%;background:#fff}
+.hole{padding-top:6mm}
+.empty{width:100%;text-align:center;color:#555;padding:20mm 0}
+footer{background:var(--navy);color:var(--cream);margin-top:24px;padding:18px 0;font-size:.92rem}
+footer a{color:var(--gold)}
+.sr{position:absolute;left:-9999px}
+.proline{margin:10px 0 0;font-size:.92rem;color:var(--muted)}
+.proline[hidden]{display:none}
+.proline a{color:var(--navy);font-weight:700}
+.reprice,.help{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:16px}
+.reprice ol,.help ol,.help ul{margin:0 0 8px;padding-left:20px}
+.reprice a{color:var(--navy);font-weight:700}
+.help h3{font-size:.98rem;margin:12px 0 4px}
+@media print{
+ @page{margin:0}
+ body{background:#fff}
+ header.top,.intro,.privacy,.editor,.pro,.proline,.reprice,.help,footer,.sheetbox-title,.noprint{display:none!important}
+ main.grid{display:block}.wrap{padding:0;max-width:none}
+ .sheetbox{border:0;padding:0;background:none;overflow:visible}
+ #sheet{box-shadow:none;margin:0;width:auto!important;min-height:0;padding:8mm;transform:none!important}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<h1><span>&#9679;</span> <span style="color:var(--cream)">Etiquetas de precio para imprimir</span></h1>
+<a class="langlink" id="tolang" href="https://busybeestudio.github.io/tools/price-tag-maker/?lang=en&amp;utm_source=website&amp;utm_medium=language-link&amp;utm_campaign=price-tag-maker" hreflang="en" lang="en" aria-label="English version of this page">English</a>
+</div></header>
+
+<div class="wrap">
+<p class="intro">Escribe tus productos y precios, elige un tamaño e imprime etiquetas listas para recortar. Sirven para tu venta de garaje, tianguis, bazar, mercado o feria de artesanía. Puedes imprimirlas en papel tamaño carta o A4. Es gratis y no necesitas registrarte.</p>
+<p class="privacy">Todo se queda en tu navegador: no se envía nada a ningún lado. Tu lista se guarda solo en este dispositivo para la próxima vez.</p>
+<main class="grid">
+<div class="editor">
+<section class="card">
+<h2>1. Estilo de la etiqueta</h2>
+<label for="shop">Nombre de tu negocio (opcional)</label>
+<input id="shop" maxlength="40" autocomplete="off">
+<div class="row2">
+<div><label for="cur">Símbolo de moneda</label><input id="cur" maxlength="4" value="$" autocomplete="off" list="curlist" aria-describedby="curhint"><datalist id="curlist"><option value="$"><option value="US$"><option value="S/"><option value="Q"><option value="L"><option value="Bs"><option value="₡"><option value="€"></datalist>
+<p class="hint" id="curhint">Escribe el de tu país, por ejemplo $, US$, S/, Q o €.</p></div>
+<div><label for="curpos">Posición del símbolo</label><select id="curpos"><option value="before">Antes del precio ($5)</option><option value="after">Después del precio (5 €)</option></select></div>
+</div>
+<div class="row2">
+<div><label for="size">Tamaño de la etiqueta</label><select id="size"><option value="sm">Pequeña (50 x 30 mm)</option><option value="md" selected>Mediana (70 x 40 mm)</option><option value="lg">Grande (90 x 55 mm)</option></select></div>
+<div><label for="paper">Papel</label><select id="paper"><option value="letter">Carta</option><option value="a4">A4</option></select></div>
+</div>
+<div class="row2">
+<div><label for="design">Diseño</label><select id="design"><option value="plain">Blanco liso</option><option value="gold">Dorado</option><option value="navy">Azul marino</option><option value="border">Blanco con marco</option></select></div>
+<div><label for="hole">Marca del agujero para colgar</label><select id="hole"><option value="0">No</option><option value="1">Sí</option></select></div>
+</div>
+<label><input type="checkbox" id="showshop" checked style="width:auto;min-height:0"> Mostrar el nombre de tu negocio en las etiquetas</label>
+</section>
+
+<section class="card">
+<h2>2. Productos</h2>
+<p class="hint">Para cada producto: nombre, nota, precio y número de copias.</p>
+<div id="items"></div>
+<div class="btns">
+<button class="btn ghost" type="button" id="add">Agregar producto</button>
+<button class="btn ghost" type="button" id="clear">Borrar todo</button>
+</div>
+<label for="bulk">Pegar una lista</label>
+<textarea id="bulk" rows="4" placeholder="Vela de soya, 14&#10;Envoltura de cera de abeja, 9.50, hecha a mano"></textarea>
+<p class="hint">Un producto por línea: nombre, precio y una nota opcional, separados por comas. Ejemplo: Vela de soya, 14. Si tus precios llevan coma decimal (9,50), sepáralos con punto y coma: Vela de soya; 9,50</p>
+<div class="btns"><button class="btn ghost" type="button" id="bulkgo">Agregar la lista</button></div>
+</section>
+
+<section class="card">
+<div class="btns" style="margin-top:0">
+<button class="btn gold" type="button" id="print">Imprimir etiquetas</button>
+<button class="btn ghost" type="button" id="sample">Ver un ejemplo</button>
+</div>
+<p class="hint"><span class="count" id="count">0</span> <span id="countword">etiquetas listas.</span> <span>En la ventana de impresión, elige tu tamaño de papel, deja los márgenes en «Predeterminados» o «Ninguno» y la escala al 100&nbsp;%.</span></p>
+</section>
+
+<section class="pro" aria-labelledby="prot">
+<h2 id="prot">Versión Pro (pago único, en Gumroad)</h2>
+<ul><li>Tu logotipo en todas las etiquetas</li><li>Más diseños para elegir</li><li>Guarda tus listas de precios y vuelve a cargarlas</li><li>Etiquetas de oferta con el precio anterior y el nuevo</li></ul>
+<p style="margin:0">Price Tag Maker Pro es un archivo que descargas de Gumroad y funciona en inglés y en español. La página de compra está en inglés. <a href="https://busybeestudios.gumroad.com/l/price-tag-maker-pro?utm_source=website&amp;utm_medium=tool&amp;utm_campaign=price-tag-maker-pro&amp;utm_content=spanish-page" target="_blank" rel="noopener">Ver Price Tag Maker Pro</a></p>
+</section>
+
+<section class="reprice" aria-labelledby="rpt">
+<h2 id="rpt">¿Precios nuevos para 2027? Vuelve a imprimir tus etiquetas en minutos</h2>
+<p>Si cambiaste tus precios para el año nuevo, pon tus etiquetas al día en tres pasos:</p>
+<ol><li>En «Pegar una lista», pega tus productos con los precios nuevos, uno por línea, y haz clic en «Agregar la lista».</li><li>Deja el mismo tamaño y diseño para que las etiquetas nuevas combinen con las de tu puesto.</li><li>Imprime, recorta y cambia las etiquetas viejas antes de tu primera venta del año.</li></ol>
+<p style="margin:0">Price Tag Maker Pro también guarda tus listas de precios: la próxima vez solo cambias los números. <a href="https://busybeestudios.gumroad.com/l/price-tag-maker-pro?utm_source=website&amp;utm_medium=crosslink&amp;utm_campaign=price-tag-maker-pro&amp;utm_content=spanish-page" target="_blank" rel="noopener">Ver Price Tag Maker Pro</a></p>
+</section>
+
+<section class="help" aria-labelledby="hlp">
+<h2 id="hlp">Cómo imprimir tus etiquetas</h2>
+<ol>
+<li>Elige el tamaño, el diseño y tu símbolo de moneda.</li>
+<li>Escribe tus productos uno por uno, o pega una lista completa.</li>
+<li>Haz clic en «Imprimir etiquetas». En la ventana de impresión, elige carta o A4 y deja la escala al 100&nbsp;%.</li>
+<li>Recorta por las líneas punteadas.</li>
+</ol>
+<h3>Consejos</h3>
+<ul>
+<li>Imprime en cartulina o papel grueso para que las etiquetas duren todo el día.</li>
+<li>Para colgar las etiquetas con hilo, elige Sí en «Marca del agujero para colgar»: verás un círculo que te indica dónde perforar.</li>
+<li>Para recortar derecho, usa una regla y un cúter, o una guillotina de papel.</li>
+<li>Si las medidas no salen exactas, revisa que la escala esté al 100&nbsp;% y los márgenes en «Ninguno».</li>
+</ul>
+</section>
+</div>
+
+<div>
+<h2 class="sheetbox-title">Vista previa</h2>
+<div class="sheetbox" id="box" role="region" aria-label="Vista previa"><div id="sheet"></div></div>
+<p class="proline" id="proline" hidden>¿Quieres más? Con Pro pones tu logotipo en cada etiqueta, haces etiquetas de oferta con el precio anterior y guardas tus listas de precios. <a href="https://busybeestudios.gumroad.com/l/price-tag-maker-pro?utm_source=website&amp;utm_medium=tool&amp;utm_campaign=price-tag-maker-pro&amp;utm_content=spanish-page-preview" target="_blank" rel="noopener">Ver Price Tag Maker Pro</a></p>
+</div>
+</main>
+</div>
+
+<footer><div class="wrap">
+<strong>Busy Bee Studio</strong> &middot; <a href="https://busybeestudio.github.io/?utm_source=website&amp;utm_medium=footer&amp;utm_campaign=price-tag-maker">Más de Busy Bee Studio</a> &middot;
+<a href="https://busybeestudio.github.io/tools/price-tag-maker/?lang=en&amp;utm_source=website&amp;utm_medium=language-link&amp;utm_campaign=price-tag-maker" hreflang="en" lang="en">English</a> &middot;
+Contacto: <a href="mailto:amirsagentsbehere@gmail.com">amirsagentsbehere@gmail.com</a>
+<div style="margin-top:6px;opacity:.85">Todo se queda en tu navegador: no se envía nada a ningún lado.</div>
+</div></footer>
+
+<script>
+(function(){
+var items=[],MAX=300,KEY="bbs_etiquetas_v1";
+var $=function(id){return document.getElementById(id)};
+var S={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+var fields=["shop","cur","curpos","size","paper","design","hole"];
+function save(){S.set(KEY,JSON.stringify({items:items,f:fields.reduce(function(o,k){o[k]=$(k).value;return o},{}),ss:$("showshop").checked}))}
+function load(){
+ var raw=S.get(KEY);if(!raw)return false;
+ try{var d=JSON.parse(raw);if(d.items&&Array.isArray(d.items))items=d.items.slice(0,100);
+ if(d.f)fields.forEach(function(k){if(d.f[k]!=null)$(k).value=d.f[k]});
+ if(typeof d.ss==="boolean")$("showshop").checked=d.ss;return true}catch(e){return false}
+}
+function fmt(p){
+ var n=parseFloat(String(p).replace(",","."));
+ var s=isNaN(n)?String(p||""):(Math.round(n)===n&&String(p).indexOf(".")<0&&String(p).indexOf(",")<0?String(n):n.toFixed(2));
+ if(s==="")return"";
+ var c=$("cur").value;
+ return $("curpos").value==="after"?s+" "+c:c+s;
+}
+function renderItems(){
+ var box=$("items");box.innerHTML="";
+ items.forEach(function(it,i){
+ var r=document.createElement("div");r.className="item";
+ r.innerHTML='<div class="nm1"><label class="sr"></label><input type="text" maxlength="40" data-k="name" style="font-weight:600"></div><div><input type="text" maxlength="40" data-k="note"></div>'+
+ '<div><label class="sr"></label><input type="text" inputmode="decimal" maxlength="9" data-k="price"></div>'+
+ '<div><label class="sr"></label><input type="number" min="1" max="60" data-k="qty"></div>'+
+ '<button type="button" class="x">&times;</button>';
+ var ins=r.querySelectorAll("input"),labs=r.querySelectorAll("label");
+ ins[0].id="i"+i+"nm";ins[1].id="i"+i+"nt";ins[2].id="i"+i+"pr";ins[3].id="i"+i+"qt";
+ labs[0].htmlFor=ins[0].id;labs[0].textContent="Nombre "+(i+1);
+ labs[1].htmlFor=ins[2].id;labs[1].textContent="Precio "+(i+1);
+ labs[2].htmlFor=ins[3].id;labs[2].textContent="Copias "+(i+1);
+ ins[0].value=it.name||"";ins[0].placeholder="Nombre del producto";
+ ins[1].value=it.note||"";ins[1].placeholder="Nota (opcional)";ins[1].setAttribute("aria-label","Nota "+(i+1)+" (opcional)");
+ ins[2].value=it.price||"";ins[2].placeholder="0.00";ins[2].title="Precio";ins[2].setAttribute("aria-label","Precio "+(i+1));
+ ins[3].value=it.qty||1;ins[3].title="Copias";ins[3].setAttribute("aria-label","Copias "+(i+1));
+ var xb=r.querySelector(".x");xb.setAttribute("aria-label","Quitar producto "+(i+1));
+ r.addEventListener("input",function(e){
+ var k=e.target.getAttribute("data-k");if(!k)return;
+ var v=e.target.value;if(k==="qty"){v=Math.max(1,Math.min(60,parseInt(v,10)||1))}
+ items[i][k]=v;render();save();
+ });
+ xb.onclick=function(){items.splice(i,1);renderItems();render();save();$("add").focus()};
+ box.appendChild(r);
+ });
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function render(){
+ var sheet=$("sheet");sheet.className=$("paper").value==="a4"?"a4":"";
+ var size=$("size").value,design=$("design").value,hole=$("hole").value==="1",shop=$("shop").value.trim(),ss=$("showshop").checked;
+ var html="",n=0;
+ items.forEach(function(it){
+ if(!(it.name||"").trim()&&!String(it.price||"").trim())return;
+ var q=Math.max(1,Math.min(60,parseInt(it.qty,10)||1));
+ for(var k=0;k<q&&n<MAX;k++,n++){
+ html+='<div class="tag s-'+size+' d-'+design+(hole?' hole':'')+'">'+
+ (ss&&shop?'<div class="shop">'+esc(shop)+'</div>':'')+
+ '<div class="nm">'+esc(it.name||"")+'</div>'+
+ '<div class="pr">'+esc(fmt(it.price))+'</div>'+
+ (it.note?'<div class="nt">'+esc(it.note)+'</div>':'')+'</div>';
+ }
+ });
+ sheet.innerHTML=html||'<div class="empty">Agrega un producto para ver aquí tus etiquetas.</div>';
+ $("count").textContent=n;$("countword").textContent=n===1?"etiqueta lista.":"etiquetas listas.";
+ if(n>0)$("proline").hidden=false;
+ $("print").disabled=n===0;$("print").style.opacity=n?1:.5;
+ var st=document.getElementById("pagestyle");
+ if(!st){st=document.createElement("style");st.id="pagestyle";document.head.appendChild(st)}
+ st.textContent="@media print{@page{size:"+($("paper").value==="a4"?"A4":"letter")+";margin:0}}";
+ fit();
+}
+function fit(){
+ var box=$("box"),sheet=$("sheet");sheet.style.transform="";sheet.style.marginBottom="";
+ var avail=box.clientWidth-24,w=sheet.offsetWidth;
+ if(w>avail&&avail>0){var s=avail/w;sheet.style.transform="scale("+s+")";sheet.style.marginBottom=(-(sheet.offsetHeight*(1-s)))+"px"}
+}
+function parseBulk(text){
+ var out=[];
+ text.split(/\r?\n/).forEach(function(line){
+ line=line.trim();if(!line)return;
+ var p=/[;\t]/.test(line)?line.split(/\s*[;\t]\s*/):line.split(/\s*,\s*/);
+ if(p.length<2){out.push({name:p[0].slice(0,40),price:"",note:"",qty:1});return}
+ var note=p.slice(2).join(", ").slice(0,40);
+ out.push({name:p[0].slice(0,40),price:p[1].replace(/[^0-9.,]/g,"").slice(0,9),note:note,qty:1});
+ });
+ return out;
+}
+$("add").onclick=function(){if(items.length>=100)return;items.push({name:"",price:"",note:"",qty:1});renderItems();render();save();
+ var last=$("i"+(items.length-1)+"nm");if(last)last.focus()};
+$("clear").onclick=function(){items=[];renderItems();render();save()};
+$("bulkgo").onclick=function(){items=items.concat(parseBulk($("bulk").value)).slice(0,100);$("bulk").value="";renderItems();render();save()};
+$("sample").onclick=function(){items=[{name:"Vela de soya",price:"14",note:"Lavanda",qty:2},{name:"Envoltura de cera de abeja",price:"9.50",note:"Hecha a mano",qty:2},{name:"Taza de cerámica",price:"28",note:"",qty:1},{name:"Tarjeta de felicitación",price:"4.5",note:"Llévate 3 por 12",qty:3}];
+ renderItems();render();save()};
+$("print").onclick=function(){window.print()};
+fields.forEach(function(k){$(k).addEventListener("input",function(){render();save()})});
+$("showshop").addEventListener("change",function(){render();save()});
+window.addEventListener("resize",fit);
+if(!load())items=[{name:"",price:"",note:"",qty:1}];
+if(!items.length)items=[{name:"",price:"",note:"",qty:1}];
+renderItems();render();
+})();
+</script>
+</body>
+</html>
