@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="https://busybeestudio.github.io/tools/price-tag-maker/">
+<link rel="alternate" hreflang="es" href="https://busybeestudio.github.io/etiquetas-de-precio/">
+<link rel="alternate" hreflang="x-default" href="https://busybeestudio.github.io/tools/price-tag-maker/">
 <title>Free Printable Price Tags: Craft Fair Tag Maker</title>
 <meta name="description" content="Make free printable price tags for craft fairs, markets and yard sales. Type your prices, pick a design and print on Letter or A4. Private, no sign-up.">
 <style>
@@ -17,6 +20,8 @@ h1 span{color:var(--gold)}
 .lang{display:inline-flex;border:2px solid var(--gold);border-radius:8px;overflow:hidden}
 .lang button{background:transparent;color:var(--cream);border:0;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer;min-height:40px}
 .lang button[aria-pressed=true]{background:var(--gold);color:var(--navy)}
+.eslink{color:var(--gold);font-weight:600;font-size:.92rem;margin-left:10px}
+@media print{.eslink{display:none!important}}
 .intro{padding:16px 0 4px;color:var(--muted)}
 .privacy{background:var(--white);border-left:5px solid var(--gold);padding:8px 12px;margin:8px 0 16px;border-radius:4px;font-size:.92rem}
 main.grid{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:20px;align-items:start}
@@ -91,7 +96,8 @@ footer a{color:var(--gold)}
 <div class="lang" role="group" aria-label="Language / Idioma">
 <button type="button" id="l-en" aria-pressed="true" lang="en">English</button>
 <button type="button" id="l-es" aria-pressed="false" lang="es">Español</button>
-</div></div></header>
+</div>
+<a class="eslink" href="https://busybeestudio.github.io/etiquetas-de-precio/?utm_source=website&amp;utm_medium=language-link&amp;utm_campaign=price-tag-maker" hreflang="es" lang="es">Página en español</a></div></header>
 
 <div class="wrap">
 <p class="intro" data-i="intro">Make free printable price tags in minutes: type your products and prices, pick a size and design, and print cut-ready tags for your craft fair, farmers market or yard sale. Works on Letter and A4 paper, in English and Spanish.</p>
@@ -348,6 +354,7 @@ $("l-es").onclick=function(){lang="es";applyLang();save()};
 window.addEventListener("resize",fit);
 if(!load()){var nl=(navigator.language||"en").toLowerCase();if(nl.indexOf("es")===0)lang="es";items=[{name:"",price:"",note:"",qty:1}]}
 if(!items.length)items=[{name:"",price:"",note:"",qty:1}];
+var qp=(location.search.match(/[?&]lang=(en|es)(&|$)/)||[])[1];if(qp)lang=qp;
 applyLang();
 })();
 </script>
