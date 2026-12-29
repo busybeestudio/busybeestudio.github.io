@@ -30,6 +30,20 @@ Each state on the list comes with its official source.
 - Español: [¿En qué estados hay examen en español?](https://busybeestudio.github.io/examen-en-espanol-por-estado/)
 - Tiếng Việt: [Bang nào cho thi bằng tiếng Việt?](https://busybeestudio.github.io/thi-nail-tieng-viet-theo-bang/)
 
+## English for work, with sound
+
+Tap a phrase to hear it in English, normal or slow. Each page also prints as a list.
+
+- Español: [inglés para técnicas de uñas](https://busybeestudio.github.io/ingles-para-tecnicas-de-unas/) (71 frases) and [inglés para limpieza de casas](https://busybeestudio.github.io/ingles-para-limpieza-de-casas/) (60 frases)
+- Tiếng Việt: [tiếng Anh ngành nail](https://busybeestudio.github.io/tieng-anh-nganh-nail/) (71 câu)
+
+## Free 2027 habit tracker
+
+Type your habits, pick a month and print. There is also a blank 14-page PDF.
+
+- English: [2027 habit tracker](https://busybeestudio.github.io/tools/habit-tracker-2027/)
+- Español: [registro de hábitos 2027](https://busybeestudio.github.io/registro-de-habitos-2027/)
+
 ## Price calculators for service businesses
 
 - [House cleaning price calculator](https://busybeestudio.github.io/tools/house-cleaning-price-calculator/) (en español: [calculadora de precios de limpieza](https://busybeestudio.github.io/calculadora-precios-limpieza/))
